@@ -1,13 +1,13 @@
 import logging
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
-import signalplot
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format="%(message)s")
-
-signalplot.apply(font_family="serif")
 
 
 # Binomial Model with risk-neutral probabilities
